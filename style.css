@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Coming+Soon&family=Indie+Flower&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Indie Flower", cursive;
+    letter-spacing: 1.5px;
+    text-decoration: none;
+}
+
+body {
+    background: linear-gradient(45deg, #ec4040, #e76bc2);
+    height: 100vh;
+    margin: 0 20px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    background: linear-gradient(45deg, #f36262, #e43bb1);
+    padding: 1.5rem 2rem;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px 0px #eeeeee5d;
+}
+
+.icon {
+    font-size: 2rem;
+    color: pink;
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+}
+
+header {
+    margin-bottom: 1rem;
+    font-size: 15px;
+}
+
+.container .banner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.container .label {
+    font-size: 18px;
+}
+
+.formulario .guess {
+    background-color: transparent;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    outline: none;
+    padding: 0.5rem;
+    padding-left: 1rem;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.btn {
+    border: 1px solid #eee;
+    outline: none;
+    background-color: #eee;
+    color: #f36262;
+    font-size: 18px;
+    padding: 0.5rem 1.2rem;
+    margin-top: 10px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 10px 0 #33333363;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: transparent;
+    color: white;
+    transition: all 0.3s ease-in-out;
+}
+
+.result {
+    font-size: 22px;
+}
+
+.wrong {
+    color: rgb(201, 14, 14);
+}
+
+.right {
+    color: green;
+}
+
+.footer {
+    background-color: #e43bb1;
+    position: fixed;
+    bottom: 0;
+    font-size: 16px;
+    display: flex;
+    justify-content: space-between;
+    padding: 3px 20px;
+    box-shadow: -3px 0 12px 0px #eeeeee5d;
+    width: 100%;
+}
+
+@media (max-width: 460px) {
+    header {
+        margin-bottom: 0.5rem;
+        font-size: 12px;
+    }
+
+    .footer {
+        flex-direction: column;
+    }
+}
